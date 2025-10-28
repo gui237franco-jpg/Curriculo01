@@ -1,0 +1,43 @@
+body {
+    background-color: purple;
+    color: yellow;
+    font-family: Arial, sans-serif;
+}
+
+.foto {
+    position: absolute;
+    top: 380px;
+    right: 100px;
+    width: 125px;
+}
+
+header {
+    background-color: #ff03dd;
+    color: 90ee90;
+    text-align: center;
+    padding: 1em 0;
+}
+
+section {
+    margin: 20px;
+    padding: 20px;
+    background-color: purple;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+h1, h2, h3 {
+    margin-top: 0;
+}
+
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+ul li {
+    background: #ff03dd;
+    margin: 5px;
+    padding: 10px;
+    border-radius: 4px;
+}
